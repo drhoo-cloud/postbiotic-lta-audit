@@ -60,7 +60,8 @@ layer3_contacts:
 
 sampling:
   source: refseq
-  cap_per_species: 500
+  cap_per_species: 500          # controls only
+  cap_per_species_lab: 1000000  # census: every RefSeq assembly
   order: api_default          # no random re-sampling on cap overflow
   controls:
     - Enterococcus faecalis
@@ -79,4 +80,4 @@ runtime:
   phobius_threads: 5          # EBI is a shared public service
   hmmer_cpus: 1
   # ★ Set your own address. EBI requires a real contact for job submission.
-  contact_email: null
+  contact_email: drhoo@khu.ac.kr

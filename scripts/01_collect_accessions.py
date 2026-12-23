@@ -78,7 +78,10 @@ def main() -> None:
     args = ap.parse_args()
 
     cfg = load_config()
-    cap = cfg["sampling"]["cap_per_species"]
+    cap_ctrl = cfg["sampling"]["cap_per_species"]
+    cap_lab = cfg["sampling"].get("cap_per_species_lab", cap_ctrl)
+    controls = set(cfg["sampling"].get("controls", []))
+    cap = cap_lab
     species = read_species(ROOT / "config" / "species.txt")
     print(f"{len(species)} taxa · cap {cap} per species"
           f"{' · complete genomes only' if args.complete_only else ''}\n")
@@ -86,7 +89,8 @@ def main() -> None:
     seen: set[str] = set()
     rows: list[tuple] = []
     for taxon in species:
-        got = [r for r in fetch_species(taxon, cap, args.complete_only)
+        this_cap = cap_ctrl if taxon in controls else cap_lab
+        got = [r for r in fetch_species(taxon, this_cap, args.complete_only)
                if r[0] not in seen]
         seen.update(r[0] for r in got)
         rows.extend(got)

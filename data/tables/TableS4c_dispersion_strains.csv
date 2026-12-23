@@ -1,0 +1,13 @@
+strain,species,predicted_class,value_used_pct,source_range
+Lacticaseibacillus rhamnosus GG (ATCC 53103),Lacticaseibacillus rhamnosus,removal,73.0,72-74
+Lacticaseibacillus casei BL23,Lacticaseibacillus casei,removal,64.0,64
+Lactiplantibacillus plantarum JCM 1149T,Lactiplantibacillus plantarum,removal,42.0,42
+L. plantarum NCIMB 8826,Lactiplantibacillus plantarum,removal,42.0,42
+Limosilactobacillus reuteri 100-23,Limosilactobacillus reuteri,no removal,76.5,74-79
+Lactobacillus gasseri JCM 1131T,Lactobacillus gasseri,no removal,55.0,55
+Lactobacillus gasseri VLG3,Lactobacillus gasseri,no removal,47.5,40-55
+Lactobacillus paragasseri JCM 1130,Lactobacillus paragasseri,no removal,47.5,40-55
+Lactobacillus paragasseri VLG2,Lactobacillus paragasseri,no removal,47.5,40-55
+Lactobacillus paragasseri VLG4,Lactobacillus paragasseri,no removal,24.0,24
+Lactobacillus paragasseri VLG1,Lactobacillus paragasseri,no removal,17.0,17
+Apilactobacillus kunkeei JCM 16173T,Apilactobacillus kunkeei,no removal,0.0,0
